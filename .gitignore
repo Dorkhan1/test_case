@@ -1,0 +1,11 @@
+# сохранения игры
+data/
+*.db
+*.db-wal
+*.db-shm
+# зависимости и сборка
+frontend/node_modules/
+/shopgame
+/bin/
+.DS_Store
+*.tsbuildinfo
